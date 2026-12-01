@@ -10,7 +10,7 @@ paginate: true
 
 # Comprendre Agile et Scrum
 
-### Application  un Blog de publication d'articles
+### Application  un Blog des articles
 
 **Projet :** Blog  laureats
 

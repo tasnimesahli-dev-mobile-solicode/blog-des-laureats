@@ -11,7 +11,7 @@ paginate: true
 
 # Créer, estimer et ordonner le Product Backlog
 
-### Projet technique : Blog de Publication des Articles
+### Projet technique : Blog  des Articles
 
 **Présenté par : Tasnime Sahli**  
 **Encadré par : ES-Sarraj Fouad**

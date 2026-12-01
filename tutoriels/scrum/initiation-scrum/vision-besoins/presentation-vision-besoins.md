@@ -20,6 +20,20 @@ size: 16:9
 
 ---
 
+
+## Plan
+
+1. Pourquoi définir les besoins ?
+2. Les 5 concepts importants
+3. La Vision Produit
+4. Les Personas
+5. Les User Stories
+6. Les Critères d'acceptation
+7. Définir le MVP
+8. Les fonctions futures
+9. Résultat attendu
+
+---
 ## Pourquoi définir les besoins ?
 
 - Comprendre le problème.
