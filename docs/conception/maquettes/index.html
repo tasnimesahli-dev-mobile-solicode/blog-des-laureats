@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog des Lauréats | SoliCode</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800" x-data="blogApp()">
+
+    <!-- NAVBAR -->
+    <header class="bg-white sticky top-0 z-40 border-b border-slate-200">
+        <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+
+            <a href="#" class="flex items-center gap-2">
+                <div class="bg-indigo-600 text-white w-10 h-10 rounded-xl flex items-center justify-center font-bold text-xl">
+                    B
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg leading-tight">Blog des Lauréats</h1>
+                    <p class="text-xs text-slate-400">Communauté SoliCode</p>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#" class="text-indigo-600">Accueil</a>
+                <a href="#articles" class="hover:text-indigo-600">Articles</a>
+                <a href="#about" class="hover:text-indigo-600">À propos</a>
+            </div>
+
+            <div class="hidden md:flex items-center gap-3">
+                <button class="bg-indigo-600 text-white px-5 py-2.5 rounded-xl font-semibold hover:bg-indigo-700 transition">
+                    Espace Lauréat →
+                </button>
+            </div>
+
+            <button @click="mobileMenu = !mobileMenu"
+                    class="md:hidden text-2xl"
+                    aria-label="Ouvrir le menu">
+                ☰
+            </button>
+        </nav>
+
+        <!-- MOBILE MENU -->
+        <div x-show="mobileMenu" x-transition
+             class="md:hidden border-t border-slate-200 bg-white p-5 space-y-4">
+            <a href="#" class="block">Accueil</a>
+            <a href="#articles" class="block">Articles</a>
+            <a href="#about" class="block">À propos</a>
+            <button class="w-full bg-indigo-600 text-white py-3 rounded-xl">
+                Espace Lauréat
+            </button>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="bg-indigo-950 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 py-20 lg:py-28">
+
+            <div class="max-w-3xl">
+                <span class="inline-block bg-indigo-800 text-indigo-200 px-4 py-2 rounded-full text-sm mb-6">
+                    ✦ La communauté des Lauréats SoliCode
+                </span>
+
+                <h2 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    Partagez votre expérience.
+                    <span class="text-indigo-400">Inspirez les autres.</span>
+                </h2>
+
+                <p class="text-indigo-200 text-lg leading-relaxed max-w-2xl mb-9">
+                    Découvrez des conseils, des tutoriels et des histoires
+                    inspirantes partagés par les lauréats de SoliCode.
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <a href="#articles"
+                       class="bg-white text-indigo-950 px-7 py-3.5 rounded-xl font-bold hover:bg-indigo-100 transition">
+                        Explorer les articles →
+                    </a>
+
+                    <a href="#about"
+                       class="border border-indigo-700 px-7 py-3.5 rounded-xl font-semibold hover:bg-indigo-900 transition">
+                        Découvrir le projet
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-6 border-t border-indigo-800 mt-16 pt-8 max-w-xl">
+                <div>
+                    <p class="text-3xl font-bold">150+</p>
+                    <p class="text-indigo-300 text-sm mt-1">Lauréats</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-bold">50+</p>
+                    <p class="text-indigo-300 text-sm mt-1">Articles</p>
+                </div>
+                <div>
+                    <p class="text-3xl font-bold">4</p>
+                    <p class="text-indigo-300 text-sm mt-1">Catégories</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ARTICLES -->
+    <main id="articles" class="max-w-7xl mx-auto px-5 lg:px-8 py-20">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+
+            <div>
+                <span class="text-indigo-600 font-semibold text-sm uppercase tracking-wider">
+                    Notre bibliothèque
+                </span>
+
+                <h2 class="text-3xl md:text-4xl font-bold mt-2">
+                    Explorez les articles
+                </h2>
+
+                <p class="text-slate-500 mt-3">
+                    Apprenez et partagez vos connaissances avec la communauté.
+                </p>
+            </div>
+
+            <div class="relative w-full md:w-80">
+                <input
+                    type="search"
+                    x-model="search"
+                    placeholder="Rechercher un article..."
+                    class="w-full bg-white border border-slate-200 rounded-xl px-5 py-3.5 outline-none focus:ring-2 focus:ring-indigo-500"
+                >
+                <span class="absolute right-4 top-3.5 text-slate-400">⌕</span>
+            </div>
+
+        </div>
+
+
+        <!-- CATEGORY FILTERS -->
+        <div class="flex gap-3 overflow-x-auto pb-4 mb-8">
+
+            <template x-for="category in categories" :key="category">
+                <button
+                    @click="activeCategory = category"
+                    :class="activeCategory === category
+                        ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-200'
+                        : 'bg-white text-slate-600 border border-slate-200 hover:border-indigo-400'"
+                    class="px-5 py-3 rounded-xl whitespace-nowrap text-sm font-semibold transition"
+                    x-text="category">
+                </button>
+            </template>
+
+        </div>
+
+
+        <!-- ARTICLES GRID -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+            <template x-for="article in filteredArticles" :key="article.id">
+
+                <article
+                    @click="selectedArticle = article"
+                    class="bg-white rounded-2xl overflow-hidden border border-slate-200 hover:shadow-xl hover:-translate-y-1 transition duration-300 cursor-pointer">
+
+                    <div class="relative">
+                        <img :src="article.image"
+                             :alt="article.title"
+                             class="w-full h-52 object-cover">
+
+                        <span
+                            class="absolute top-4 left-4 px-3 py-1.5 rounded-lg text-xs font-bold"
+                            :class="article.color"
+                            x-text="article.category">
+                        </span>
+                    </div>
+
+                    <div class="p-6">
+
+                        <p class="text-xs text-slate-400 mb-3"
+                           x-text="article.date">
+                        </p>
+
+                        <h3 class="text-xl font-bold mb-3 leading-snug"
+                            x-text="article.title">
+                        </h3>
+
+                        <p class="text-slate-500 text-sm leading-relaxed mb-6"
+                           x-text="article.description">
+                        </p>
+
+                        <div class="flex items-center justify-between border-t border-slate-100 pt-4">
+
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 bg-indigo-100 text-indigo-700 rounded-full flex items-center justify-center font-bold"
+                                     x-text="article.author.charAt(0)">
+                                </div>
+
+                                <span class="text-sm font-semibold"
+                                      x-text="article.author">
+                                </span>
+                            </div>
+
+                            <span class="text-indigo-600 font-semibold text-sm">
+                                Lire →
+                            </span>
+                        </div>
+
+                    </div>
+                </article>
+
+            </template>
+
+        </div>
+
+
+        <!-- EMPTY STATE -->
+        <div x-show="filteredArticles.length === 0"
+             class="text-center py-20"
+             style="display:none">
+
+            <div class="text-5xl mb-5">🔍</div>
+
+            <h3 class="text-2xl font-bold mb-3">
+                Aucun article trouvé
+            </h3>
+
+            <p class="text-slate-500 mb-6">
+                Essayez une autre recherche ou catégorie.
+            </p>
+
+            <button @click="search = ''; activeCategory = 'Tous'"
+                    class="bg-indigo-600 text-white px-6 py-3 rounded-xl">
+                Réinitialiser
+            </button>
+        </div>
+
+    </main>
+
+
+    <!-- ARTICLE MODAL -->
+    <div x-show="selectedArticle"
+         x-transition
+         @click.self="selectedArticle = null"
+         @keydown.escape.window="selectedArticle = null"
+         style="display:none"
+         class="fixed inset-0 z-50 bg-slate-950/70 flex items-center justify-center p-4">
+
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+
+            <div class="relative">
+                <img :src="selectedArticle?.image"
+                     class="w-full h-64 object-cover"
+                     alt="">
+
+                <button @click="selectedArticle = null"
+                        class="absolute top-4 right-4 bg-white rounded-full w-10 h-10 text-xl">
+                    ×
+                </button>
+            </div>
+
+            <div class="p-7">
+                <span class="text-indigo-600 text-sm font-bold"
+                      x-text="selectedArticle?.category">
+                </span>
+
+                <h2 class="text-3xl font-bold mt-3 mb-4"
+                    x-text="selectedArticle?.title">
+                </h2>
+
+                <p class="text-slate-400 text-sm mb-6"
+                   x-text="selectedArticle?.author + ' • ' + selectedArticle?.date">
+                </p>
+
+                <p class="text-slate-600 leading-8"
+                   x-text="selectedArticle?.content">
+                </p>
+
+                <button @click="selectedArticle = null"
+                        class="mt-8 bg-indigo-600 text-white px-6 py-3 rounded-xl">
+                    Fermer
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer id="about" class="bg-indigo-950 text-white">
+
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+            <div>
+                <h3 class="text-xl font-bold mb-4">
+                    Blog des Lauréats
+                </h3>
+
+                <p class="text-indigo-300 text-sm leading-7">
+                    Une communauté pour partager les expériences,
+                    transmettre les connaissances et inspirer les futurs talents.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-bold mb-4">Navigation</h3>
+
+                <div class="space-y-3 text-indigo-300 text-sm">
+                    <a href="#" class="block hover:text-white">Accueil</a>
+                    <a href="#articles" class="block hover:text-white">Articles</a>
+                    <a href="#about" class="block hover:text-white">À propos</a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-bold mb-4">Notre formation</h3>
+
+                <p class="text-indigo-300 text-sm leading-7">
+                    Centre SoliCode Tanger<br>
+                    OFPPT — Promotion 2026
+                </p>
+            </div>
+
+        </div>
+
+        <div class="border-t border-indigo-800 text-center py-6 text-indigo-400 text-sm">
+            © 2026 Blog des Lauréats — Tous droits réservés.
+        </div>
+
+    </footer>
+
+
+    <!-- ALPINE.JS -->
+    <script>
+        function blogApp() {
+            return {
+                mobileMenu: false,
+                search: '',
+                activeCategory: 'Tous',
+                selectedArticle: null,
+
+                categories: [
+                    'Tous',
+                    'Conseils Carrière',
+                    'Tutoriels Laravel',
+                    'Insertion Professionnelle',
+                    'Architecture & Bonnes Pratiques'
+                ],
+
+                articles: [
+                    {
+                        id: 1,
+                        title: 'Comment réussir son entretien technique ?',
+                        category: 'Conseils Carrière',
+                        color: 'bg-blue-100 text-blue-700',
+                        description: 'Les meilleures astuces pour préparer et réussir un entretien technique.',
+                        content: 'Pour réussir un entretien technique, préparez les bases de programmation, entraînez-vous avec des exercices pratiques et apprenez à expliquer clairement vos projets et vos choix techniques.',
+                        author: 'Youssef',
+                        date: '10 Décembre 2026',
+                        image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800'
+                    },
+                    {
+                        id: 2,
+                        title: 'Débuter avec le framework Laravel',
+                        category: 'Tutoriels Laravel',
+                        color: 'bg-red-100 text-red-700',
+                        description: 'Découvrez les bases de Laravel et créez votre première application web.',
+                        content: 'Laravel est un framework PHP qui permet de développer des applications web de manière organisée. Il propose des fonctionnalités comme les routes, les contrôleurs, les modèles et les migrations.',
+                        author: 'Sara',
+                        date: '08 Décembre 2026',
+                        image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800'
+                    },
+                    {
+                        id: 3,
+                        title: 'Réussir son insertion professionnelle',
+                        category: 'Insertion Professionnelle',
+                        color: 'bg-green-100 text-green-700',
+                        description: 'Préparez votre CV, votre portfolio et votre entrée dans le monde professionnel.',
+                        content: 'L’insertion professionnelle demande une bonne préparation. Construisez un CV clair, développez votre portfolio et préparez-vous à présenter vos compétences et vos projets.',
+                        author: 'Amine',
+                        date: '05 Décembre 2026',
+                        image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800'
+                    },
+                    {
+                        id: 4,
+                        title: 'Comprendre l’architecture MVC',
+                        category: 'Architecture & Bonnes Pratiques',
+                        color: 'bg-purple-100 text-purple-700',
+                        description: 'Comprenez comment organiser votre code avec le modèle MVC.',
+                        content: 'MVC signifie Model, View et Controller. Le Model gère les données, la View affiche les informations et le Controller gère les interactions. Cette architecture facilite la maintenance.',
+                        author: 'Omar',
+                        date: '02 Décembre 2026',
+                        image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800'
+                    }
+                ],
+
+                get filteredArticles() {
+                    return this.articles.filter(article => {
+                        const categoryMatch =
+                            this.activeCategory === 'Tous' ||
+                            article.category === this.activeCategory;
+
+                        const term = this.search.toLowerCase().trim();
+
+                        const searchMatch =
+                            article.title.toLowerCase().includes(term) ||
+                            article.description.toLowerCase().includes(term) ||
+                            article.category.toLowerCase().includes(term) ||
+                            article.author.toLowerCase().includes(term);
+
+                        return categoryMatch && searchMatch;
+                    });
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
