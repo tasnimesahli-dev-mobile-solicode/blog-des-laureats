@@ -5,7 +5,7 @@ paginate: true
 size: 16:9
 ---
 
-![Logo OFPPT](../product%20backlog/images/ofppt-logo.png) ![Logo SoliCode](../product%20backlog/images/solicode-logo.png)
+![Logo OFPPT](../decouvrir-product-backlog//images/ofppt-logo.png) ![Logo SoliCode](../decouvrir-product-backlog//images/solicode-logo.png)
 
 # Product Vision & User Stories
 
