@@ -1,8 +1,13 @@
 # Planifier, découper et piloter un Sprint de développement
 
-## Projet : Blog de Publication des Articles
+**Projet :** Blog de Publication des Articles  
+**Réalisé par :** Tasnime Sahli  
+**Encadré par :** ES-Sarraj Fouad  
+**Établissement :** SoliCode Tanger – OFPPT
 
-### 1. Sprint Goal
+---
+
+## 1. Sprint Goal
 
 **Sprint Goal :** Permettre à l'administrateur d'ajouter un article et de consulter la liste des articles.
 
@@ -10,7 +15,9 @@ Ce Sprint vise à réaliser les fonctionnalités essentielles pour gérer les ar
 
 ---
 
-### 2. Sprint Backlog
+## 2. Sprint Backlog
+
+Le Sprint Backlog contient les User Stories sélectionnées pour le Sprint.
 
 | User Story | Story Points |
 |---|---:|
@@ -20,9 +27,9 @@ Ce Sprint vise à réaliser les fonctionnalités essentielles pour gérer les ar
 
 ---
 
-### 3. Découpage en micro-tâches techniques
+## 3. Découpage en micro-tâches techniques
 
-#### US01 – Ajouter un article
+### US01 – Ajouter un article
 
 | Tâche | Estimation |
 |---|---:|
@@ -32,7 +39,7 @@ Ce Sprint vise à réaliser les fonctionnalités essentielles pour gérer les ar
 | Enregistrer l'article en base de données | 2h |
 | **Total** | **8h** |
 
-#### US02 – Consulter les articles
+### US02 – Consulter les articles
 
 | Tâche | Estimation |
 |---|---:|
@@ -44,7 +51,7 @@ Ce Sprint vise à réaliser les fonctionnalités essentielles pour gérer les ar
 
 ---
 
-### 4. Tableau Kanban
+## 4. Tableau Kanban
 
 Le tableau Kanban permet de visualiser l'avancement des tâches.
 
@@ -53,28 +60,26 @@ Le tableau Kanban permet de visualiser l'avancement des tâches.
 | Validation | Traitement PHP | Formulaire article | Liste articles |
 | Enregistrement DB | | | |
 
-**WIP Limit :** Maximum 2 tâches simultanément dans la colonne « En cours ».
+**Limite WIP :** Maximum 2 tâches simultanément dans la colonne « En cours ».
 
 ---
 
-### 5. Daily Scrum
+## 5. Daily Scrum
 
 Le Daily Scrum est une réunion quotidienne de 15 minutes maximum. Il permet de suivre le travail et d'identifier les obstacles.
 
-Les 3 questions :
+### Les 3 questions
 
 - Qu'ai-je fait hier ?
 - Que vais-je faire aujourd'hui ?
 - Quels sont les obstacles rencontrés ?
 
-**Exemple de blocage :** L'article ne s'enregistre pas dans la base de données.
+### Exemple de blocage
+
+**Blocage :** L'article ne s'enregistre pas dans la base de données.
 
 **Action :** Vérifier la connexion MySQL et le traitement PHP avec l'équipe.
 
 ---
 
-### 6. Conclusion
-
-La planification d'un Sprint permet de définir un objectif clair, de choisir les User Stories et de les diviser en petites tâches.
-
-Le Sprint Goal donne une direction, le Sprint Backlog organise le travail, et le Kanban et le Daily Scrum permettent de suivre l'avancement et de résoudre les problèmes.
+## 6
