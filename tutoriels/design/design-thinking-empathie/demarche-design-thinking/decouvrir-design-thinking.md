@@ -5,7 +5,7 @@ paginate: true
 size: 16:9
 ---
 
-![Logo OFPPT](../../../scrum/initiation-scrum/product%20backlog/images/ofppt-logo.png) ![Logo SoliCode](../../../scrum/initiation-scrum/product%20backlog/images/solicode-logo.png)
+![Logo OFPPT](../../../scrum/initiation-scrum/decouvrir-product-backlog//images/ofppt-logo.png) ![Logo SoliCode](../../../scrum/initiation-scrum/decouvrir-product-backlog//images/solicode-logo.png)
 
 # Démarche Design Thinking
 
