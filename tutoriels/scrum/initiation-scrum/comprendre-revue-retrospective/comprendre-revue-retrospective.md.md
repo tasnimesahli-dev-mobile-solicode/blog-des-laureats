@@ -1,93 +1,114 @@
+# Fiche de Synthèse — Sprint Review & Sprint Retrospective
 
-# Fiche Technique — Sprint Review & Retrospective
+**Projet :** Blog de Publication des Articles
+**Réalisé par :** Tasnime Sahli
+**Encadré par :** ES-Sarraj Fouad
+**Établissement :** SoliCode Tanger – OFPPT
 
-## 1. Objectif
+---
 
-Valider le travail réalisé pendant le Sprint, présenter l'incrément du Blog, collecter les feedbacks et améliorer le travail.
+## 1. Différence entre Sprint Review et Sprint Retrospective
 
-## 2. Sprint Review
+### Sprint Review
 
-La Sprint Review est une réunion pour présenter le Blog aux utilisateurs et aux parties prenantes.
+La Sprint Review est une réunion organisée à la fin du Sprint pour présenter le travail réalisé au Product Owner (formateur).
 
-### Étapes :
-1. Présenter les objectifs du Sprint.
-2. Montrer les fonctionnalités réalisées.
-3. Tester le Blog en direct (Live Demo).
-4. Collecter les feedbacks.
-5. Mettre à jour le Product Backlog.
+Elle permet de :
 
-## 3. Validation de l'incrément (DoD)
+- Présenter les fonctionnalités développées.
+- Faire une démonstration de l'application.
+- Collecter les feedbacks.
+- Vérifier si les objectifs du Sprint sont atteints.
+- Obtenir une validation Go / No-Go du Product Owner.
 
-DoD (Definition of Done) = les conditions pour dire qu'une fonctionnalité est terminée.
+### Sprint Retrospective
 
-### Checklist :
-- [ ] Le code fonctionne.
-- [ ] Les articles sont enregistrés dans la base de données.
-- [ ] Les tests sont réussis.
-- [ ] Aucune erreur importante.
-- [ ] Le design est responsive.
-- [ ] Le code est envoyé sur GitHub.
+La Sprint Retrospective est une réunion organisée après la Sprint Review pour analyser la manière de travailler pendant le Sprint.
 
-## 4. Exemple de démonstration
+Elle permet de :
 
-**Projet : Blog de Publication des Articles.**
+- Identifier les points positifs.
+- Identifier les difficultés rencontrées.
+- Proposer des améliorations pour le prochain Sprint.
 
-Fonctionnalités présentées :
-- Afficher la page d'accueil.
-- Consulter les articles publiés.
+**Différence :**
+
+| Sprint Review                              | Sprint Retrospective                          |
+| ------------------------------------------ | --------------------------------------------- |
+| Concerne le produit développé.             | Concerne la manière de travailler.            |
+| Présenter et vérifier les fonctionnalités. | Analyser les points forts et les difficultés. |
+| Collecter les feedbacks du Product Owner.  | Définir des actions d'amélioration.           |
+
+---
+
+## 2. Exemple de démonstration — Sprint Review
+
+**Projet : Blog de Publication des Articles**
+
+### Objectif de la démonstration
+
+Montrer que l'administrateur peut ajouter un article et consulter la liste des articles.
+
+### Fonctionnalités présentées
+
+- Afficher la liste des articles.
 - Ajouter un nouvel article.
-- Afficher les détails d'un article.
+- Enregistrer l'article dans la base de données MySQL.
+- Consulter les articles publiés.
 
-### Scénario :
+### Scénario de démonstration
+
 1. Ouvrir le Blog.
 2. Afficher la liste des articles.
 3. Ajouter un nouvel article.
-4. Vérifier son enregistrement.
-5. Consulter les détails de l'article.
+4. Vérifier son enregistrement dans MySQL.
+5. Consulter l'article dans la liste.
 
-## 5. Feedbacks utilisateurs
+### Validation Go / No-Go
 
-| Feedback | Action proposée |
-|---|---|
-| Je veux chercher un article. | Ajouter une recherche. |
-| Je veux lire un article complet. | Améliorer la page détail. |
-| La navigation est difficile. | Améliorer le menu. |
+Le Product Owner (formateur) vérifie les fonctionnalités présentées.
 
-Les nouvelles demandes sont ajoutées au Product Backlog et priorisées.
+- **Go :** les fonctionnalités répondent aux attentes et le travail peut être validé.
+- **No-Go :** certaines fonctionnalités doivent être corrigées ou améliorées.
 
-## 6. Sprint Retrospective
+---
 
-La Sprint Retrospective est une réunion pour analyser le travail et trouver des améliorations.
+## 3. Sprint Retrospective
 
-### Les 3 questions :
-- What went well? : Qu'est-ce qui a bien marché ?
-- What didn't go well? : Qu'est-ce qui n'a pas bien marché ?
-- What can we improve? : Qu'est-ce qu'on peut améliorer ?
+La Sprint Retrospective permet d'analyser le déroulement du Sprint et de trouver des solutions pour améliorer le travail.
 
-### Bilan du Sprint 1
+### Bilan du Sprint
 
 **Points positifs :**
+
 - La structure du Blog est réalisée.
 - Les fonctionnalités principales sont développées.
-- Le projet avance.
+- Les User Stories sont découpées en tâches.
 
-**Points négatifs :**
+**Difficultés rencontrées :**
+
 - Quelques difficultés pendant les tests.
+- Des problèmes de connexion à la base de données.
 - La gestion du temps doit être améliorée.
-- L'organisation des tâches peut être améliorée.
 
-## 7. Plan d'amélioration — Sprint 2
+---
 
-| Action | Responsable | Mesure |
-|---|---|---|
-| Organiser les tâches. | Développeuse | Backlog mis à jour |
-| Tester chaque fonctionnalité. | Développeuse | 100% des fonctionnalités terminées testées |
-| Améliorer le suivi. | Développeuse | Mise à jour quotidienne |
+## 4. Action d'amélioration — Sprint suivant
 
-## 8. Conclusion
+Pour améliorer mon travail pendant le prochain Sprint, je propose :
 
-La Sprint Review permet de vérifier le Blog et de recevoir les avis des utilisateurs.
+| Action                                                | Objectif                         |
+| ----------------------------------------------------- | -------------------------------- |
+| Organiser les tâches avant le développement.          | Mieux gérer le temps.            |
+| Tester chaque fonctionnalité après son développement. | Détecter les erreurs rapidement. |
+| Mettre à jour le Kanban quotidiennement.              | Suivre l'avancement du travail.  |
 
-La Sprint Retrospective permet d'améliorer notre façon de travailler.
+---
 
-Les deux réunions nous aident à améliorer le produit et à préparer un meilleur Sprint suivant.
+## 5. Conclusion
+
+La Sprint Review permet de présenter le travail réalisé et de vérifier les fonctionnalités avec le Product Owner.
+
+La Sprint Retrospective permet d'analyser la manière de travailler et de proposer des améliorations.
+
+Les deux réunions permettent d'améliorer le produit et de mieux préparer le Sprint suivant.
