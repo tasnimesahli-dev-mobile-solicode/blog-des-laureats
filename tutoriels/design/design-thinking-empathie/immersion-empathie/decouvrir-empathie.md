@@ -1,47 +1,65 @@
+# Découvrir la phase Empathie et la carte d'empathie
 
-# Découvrir la phase Empathie — Blog des Articles
+## 1. Objectif de l'atelier
 
-## 1. Profil utilisateur
+Comprendre les besoins, les difficultés et les attentes de l'administrateur grâce à l'écoute active et à l'observation, avant de proposer une solution.
 
-**Utilisateur :** Lecteur
+## 2. Profil utilisateur
 
-**Description :** Personne qui utilise le Blog des Articles pour lire des articles.
+- **Projet :** Blog de Publication des Articles.
+- **Utilisateur cible :** Administrateur.
+- **Contexte :** Responsable de la gestion des articles du blog. Il utilise une interface d'administration pour ajouter, modifier, supprimer et organiser les articles.
 
-## 2. Étape 1 — Préparer 5 questions ouvertes
+## 3. Préparer 5 questions ouvertes
 
-1. Comment recherchez-vous des articles ?
-2. Quelles difficultés rencontrez-vous lorsque vous cherchez un article ?
-3. Comment choisissez-vous un article à lire ?
-4. Quelles informations recherchez-vous dans un article ?
-5. Qu'est-ce que vous souhaitez améliorer dans un site de lecture d'articles ?
+1. Comment gérez-vous actuellement les articles du blog ?
+2. Comment ajoutez-vous un nouvel article ?
+3. Quelles difficultés rencontrez-vous pendant la gestion des articles ?
+4. Comment corrigez-vous une erreur dans un article publié ?
+5. Quelles améliorations souhaitez-vous dans votre travail ?
 
-## 3. Étape 2 — Observer et noter les faits
+## 4. Observer et noter les faits
 
-### Verbatims
-- « Je veux trouver facilement les articles. »
-- « Je perds du temps lorsque je cherche un article. »
+**Verbatims (ce que l'utilisateur dit) :**
+- « Je veux ajouter des articles facilement. »
+- « Je souhaite modifier un article sans difficulté. »
+- « Je veux retrouver rapidement les articles publiés. »
 
-### Actions observées
-- L'utilisateur recherche des articles.
-- L'utilisateur consulte les catégories.
-- L'utilisateur ouvre plusieurs articles.
+**Actions observées (ce que l'utilisateur fait) :**
+- Accède à l'interface d'administration.
+- Remplit le formulaire pour ajouter un article.
+- Modifie les informations d'un article.
+- Consulte la liste des articles.
+- Supprime un article si nécessaire.
 
-## 4. Étape 3 — Carte d'Empathie
+## 5. Carte d'empathie
 
 | Quadrant | Observations |
 |---|---|
-| **Dit** | « Je veux trouver facilement les articles. » |
-| **Fait** | Il recherche des articles et consulte les catégories. |
-| **Pense** | Il souhaite trouver rapidement les informations. |
-| **Ressent** | Il se sent frustré lorsqu'il ne trouve pas un article. |
+| **Dit** | « Je veux ajouter des articles facilement. » |
+| **Fait** | Ajoute, modifie, consulte et supprime des articles. |
+| **Pense** | Souhaite avoir une interface simple pour gérer les articles. |
+| **Ressent** | Peut ressentir de la frustration lorsqu'il rencontre des difficultés pendant la gestion. |
 
-### Pains (Douleurs)
-- Difficulté à trouver des articles.
-- Perte de temps pendant la recherche.
-- Difficulté à trouver les informations.
+## 6. Pains et Gains
 
-### Gains (Bénéfices attendus)
-- Trouver facilement les articles.
+**Pains (Douleurs) :**
+- Difficulté à gérer les articles.
+- Perte de temps pendant la modification.
+- Risque d'erreurs lors de la saisie.
+- Difficulté à retrouver un article.
+
+**Gains (Bénéfices attendus) :**
 - Gagner du temps.
-- Accéder rapidement aux informations.
+- Gérer facilement les articles.
+- Réduire les erreurs.
+- Ajouter, modifier et supprimer facilement les articles.
+- Avoir une interface claire et simple.
 
+## 7. Synthèse et conclusion
+
+L'administrateur a besoin d'une interface simple permettant de gérer facilement les articles du blog.
+
+La phase Empathie permet de comprendre ses besoins grâce à l'écoute, l'observation et la carte d'empathie (*Dit, Fait, Pense, Ressent*).
+
+Cette analyse servira de base à la prochaine phase : **Définition**, pour formuler le problème utilisateur et identifier ses besoins prioritaires.

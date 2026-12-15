@@ -5,203 +5,147 @@ paginate: true
 size: 16:9
 ---
 
-![Logo OFPPT](../../../scrum/initiation-scrum/decouvrir-product-backlog//images/ofppt-logo.png) ![Logo SoliCode](../../../scrum/initiation-scrum/decouvrir-product-backlog//images/solicode-logo.png)
+<!-- _class: lead -->
 
-# Démarche Design Thinking
+![Logo OFPPT](../../../scrum/initiation-scrum/decouvrir-product-backlog/images/ofppt-logo.png) ![Logo SoliCode](../../../scrum/initiation-scrum/decouvrir-product-backlog/images/solicode-logo.png)
 
-### Comprendre les besoins et trouver des solutions adaptées
+# Le Design Thinking
 
-**Apprenant :** Tasnime Sahli | **Encadrant :** Es-saraj Fouad
+### Comprendre les besoins des utilisateurs
 
-**Centre SoliCode Tanger — OFPPT**
+**Apprenante :** Tasnime Sahli  
+**Encadrant :** ES-Sarraj Fouad
+
+**SoliCode Tanger — OFPPT**
 
 ---
 
 ## Plan
 
-1. Pourquoi utiliser le Design Thinking ?
-2. Les 5 phases du Design Thinking
-3. Le modèle du Double Diamant
-4. Discover et Define
-5. Develop et Deliver
-6. Divergence et Convergence
-7. Application au projet Blog des Articles
-8. Résultat attendu
+1. C'est quoi le Design Thinking ?
+2. Les 5 étapes
+3. Le Double Diamant
+4. Divergence et Convergence
+5. Exemple : Blog des Articles
 
 ---
 
-## Pourquoi utiliser le Design Thinking ?
+## 1. C'est quoi le Design Thinking ?
 
-- Comprendre les besoins des utilisateurs.
-- Identifier les problèmes.
-- Proposer des solutions adaptées.
-- Tester les solutions.
-- Améliorer le produit.
+Le Design Thinking est une méthode pour créer une solution.
 
----
+Elle permet de :
 
-## Les 5 phases du Design Thinking
-
-- **Empathie :** comprendre l'utilisateur et ses besoins.
-- **Définition :** identifier le problème principal.
-- **Idéation :** proposer plusieurs idées.
-- **Prototypage :** créer une première version de la solution.
-- **Test :** essayer la solution avec les utilisateurs.
+- Comprendre l'utilisateur.
+- Trouver son problème.
+- Chercher une solution.
+- Tester la solution.
 
 ---
 
-## La phase Empathie
+## 2. Les 5 étapes
 
-Comprendre l'utilisateur et ses besoins.
-
-### Exemple : Blog des Articles
-
-- Les utilisateurs veulent consulter des articles.
-- Ils veulent trouver facilement les informations.
-- Ils ont besoin d'une plateforme simple et organisée.
+1. **Empathie :** comprendre l'utilisateur.
+2. **Définition :** trouver le problème.
+3. **Idéation :** chercher des idées.
+4. **Prototypage :** créer une maquette.
+5. **Test :** essayer la maquette.
 
 ---
 
-## La phase Définition
+## 3. Empathie et Définition
 
-Identifier et définir le problème principal.
+**Empathie :** écouter et comprendre l'utilisateur.
 
-### Exemple : Blog des Articles
-
-**Problème :**
-
-Les utilisateurs ont des difficultés à trouver des articles organisés dans un seul espace.
-
-**Objectif :**
-
-Créer une plateforme qui facilite la consultation des articles.
-
----
-
-## La phase Idéation
-
-Proposer plusieurs idées pour résoudre le problème.
-
-### Exemples
-
-- Créer une page d'accueil.
-- Ajouter des catégories.
-- Ajouter une barre de recherche.
-- Créer une page de détail pour chaque article.
-
----
-
-## La phase Prototypage
-
-Créer une première version de la solution.
+**Définition :** trouver son problème principal.
 
 ### Exemple
 
-Réaliser une maquette de :
-
-- La page d'accueil.
-- La liste des articles.
-- La page de détail d'un article.
-- Les catégories.
+Le lecteur ne trouve pas facilement les articles.
 
 ---
 
-## La phase Test
+## 4. Idéation et Prototypage
 
-Tester la solution avec les utilisateurs.
+**Idéation :** chercher plusieurs idées.
+
+**Prototypage :** créer une première maquette.
+
+### Exemple
+
+- Une page d'accueil.
+- Des catégories.
+- Une barre de recherche.
+
+---
+
+## 5. Test
+
+**Test :** essayer la maquette avec les utilisateurs.
 
 ### Objectifs
 
-- Vérifier si la plateforme est facile à utiliser.
-- Vérifier si les articles sont faciles à trouver.
-- Recueillir les remarques des utilisateurs.
-- Améliorer le prototype.
+- Vérifier si elle est facile à utiliser.
+- Trouver les erreurs.
+- Améliorer la maquette.
 
 ---
 
-## Le modèle du Double Diamant
+## 6. Le Double Diamant
 
-Le Double Diamant est un modèle qui permet de trouver le bon problème et la meilleure solution.
+Le Double Diamant contient deux parties :
 
-Il contient 4 phases :
+**Diamant 1 : Comprendre le problème**
 
-- **Discover :** découvrir plusieurs problèmes.
-- **Define :** choisir le problème principal.
-- **Develop :** proposer plusieurs solutions.
-- **Deliver :** choisir et préparer la meilleure solution.
+- Discover : découvrir.
+- Define : choisir le problème.
 
----
+**Diamant 2 : Trouver une solution**
 
-## Le premier diamant : Discover et Define
-
-### Discover — Divergence
-
-- Explorer plusieurs problèmes.
-- Comprendre les besoins des utilisateurs.
-- Collecter des informations.
-
-### Define — Convergence
-
-- Analyser les informations.
-- Choisir le problème principal.
-- Définir clairement le problème.
+- Develop : chercher des idées.
+- Deliver : choisir et tester une solution.
 
 ---
 
-## Le deuxième diamant : Develop et Deliver
+## 7. Divergence et Convergence
 
-### Develop — Divergence
+**Divergence :** chercher plusieurs possibilités.
 
-- Proposer plusieurs idées.
-- Imaginer différentes solutions.
-- Explorer les possibilités.
-
-### Deliver — Convergence
-
-- Comparer les solutions.
-- Choisir la meilleure solution.
-- Préparer sa réalisation.
-
----
-
-## Divergence et Convergence
+**Convergence :** choisir la meilleure possibilité.
 
 | Divergence | Convergence |
 |---|---|
-| Explorer plusieurs possibilités. | Analyser les possibilités. |
-| Chercher plusieurs problèmes. | Choisir le problème principal. |
-| Proposer plusieurs solutions. | Choisir la meilleure solution. |
+| Chercher | Choisir |
+| Explorer | Décider |
+| Imaginer | Trier |
 
 ---
 
-## Application au projet Blog des Articles
+## 8. Exemple : Blog des Articles
 
-### Problème identifié
+**Problème :**
 
-Les utilisateurs ont des difficultés à trouver des articles organisés dans un seul espace.
+Le lecteur a du mal à trouver des articles.
 
-### Solutions proposées
+**Solutions :**
 
 - Une page d'accueil.
-- Des catégories d'articles.
-- Une barre de recherche.
-- Une page de détail pour chaque article.
+- Des catégories.
+- Une recherche.
+- Une page de détails.
 
 ---
 
-## Résultat attendu
+<!-- _class: lead -->
 
-L'utilisateur peut :
+# Conclusion
 
-- Consulter la liste des articles.
-- Choisir une catégorie.
-- Rechercher un article.
-- Consulter les détails d'un article.
+Le Design Thinking aide à comprendre l'utilisateur.
 
-Le Design Thinking permet de comprendre les besoins des utilisateurs.
-
-Le Double Diamant permet de trouver le bon problème et de choisir la meilleure solution.
+Il permet de trouver un problème et de créer une bonne solution.
 
 ---
 
-## Merci pour votre attention !
+<!-- _class: lead -->
+
+# Merci pour votre attention !
