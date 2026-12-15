@@ -1,94 +1,111 @@
+# Carte d'empathie – Blog des Lauréats SoliCode
 
-# Carte d'Empathie : Blog des Lauréats
+## 1. Introduction
 
-## 1. Carte d'Empathie : Youssef (Apprenant)
+La carte d'empathie permet de comprendre les utilisateurs du Blog des Lauréats.
 
-- **Ce qu'il Dit :**
-  - "Avant mon premier stage, je ne savais pas comment se passait un test technique."
-  - "J'ai besoin de conseils réels sur le marché local."
+Elle aide à connaître leurs besoins, leurs problèmes, leurs pensées et leurs émotions.
 
-- **Ce qu'il Fait :**
-  - Cherche des tutoriels sur Google et YouTube sans contexte local.
-  - Lit les articles surtout sur smartphone pendant ses trajets.
+Nous étudions trois profils : Youssef, Sara et Karim.
 
-- **Ce qu'il Pense :**
-  - "Les conseils d'un ancien élève valent plus qu'un tutoriel générique."
-  - "J'ai peur d'échouer aux entretiens par manque de préparation."
+## 2. Carte d'empathie – Youssef (Apprenant)
 
-- **Ce qu'il Ressent :**
-  - **Anxiété :** Stress face au premier stage et aux questions techniques.
-  - **Besoin de repères :** Envie de suivre l'exemple concret des anciens.
+| Quadrant | Description |
+|---|---|
+| **Dit** | « Je veux apprendre grâce aux expériences des anciens étudiants. » |
+| **Fait** | Il cherche des articles sur les stages et les entretiens. Il utilise son PC et son smartphone. |
+| **Pense** | « Les conseils des anciens étudiants peuvent m'aider à trouver un travail. » |
+| **Ressent** | Il est motivé, curieux et parfois inquiet pour son avenir. |
 
----
+**Pains (Problèmes) :**
+- Il ne trouve pas facilement les bons articles.
+- Il perd du temps à chercher des informations.
+- Il ne sait pas toujours si les informations sont fiables.
 
-## 2. Carte d'Empathie : Sara (Lauréate)
+**Gains (Bénéfices) :**
+- Trouver des conseils utiles.
+- Lire les expériences des anciens étudiants.
+- Préparer les stages et les entretiens.
 
-- **Ce qu'elle Dit :**
-  - "Sur LinkedIn, nos partages techniques se perdent vite dans le flux."
-  - "Je veux partager mon expérience, mais maintenir un blog prend trop de temps."
-
-- **Ce qu'elle Fait :**
-  - Partage des bouts de code sur GitHub sans explication écrite.
-  - Répond parfois aux apprenants sur WhatsApp sans archivage.
-
-- **Ce qu'elle Pense :**
-  - "Mon parcours est-il assez solide pour publier un article public ?"
-  - "Si publier demande trop d'étapes, je vais vite abandonner."
-
-- **Ce qu'elle Ressent :**
-  - **Fierté :** Envie d'aider les promotions suivantes et de montrer son parcours.
-  - **Isolement :** Difficulté à garder un lien régulier avec l'école.
+**Opportunités (Idées pour le blog) :**
+- Ajouter une barre de recherche.
+- Classer les articles par catégories et tags.
+- Afficher le temps de lecture et le profil de l'auteur.
+- Adapter le blog aux smartphones.
 
 ---
 
-## 3. Carte d'Empathie : Karim (Formateur & Modérateur)
+## 3. Carte d'empathie – Sara (Lauréate en poste)
 
-- **Ce qu'il Dit :**
-  - "Les retours de nos anciens rassurent beaucoup les apprenants."
-  - "Il faut vérifier la qualité des articles avant la mise en ligne."
+| Quadrant | Description |
+|---|---|
+| **Dit** | « Je veux partager mon expérience pour aider les étudiants. » |
+| **Fait** | Elle écrit des articles sur son travail et partage ses expériences sur LinkedIn. |
+| **Pense** | « Mon expérience peut aider les nouveaux étudiants. » |
+| **Ressent** | Elle est fière et motivée, mais elle a peur de faire des erreurs dans ses articles. |
 
-- **Ce qu'il Fait :**
-  - Invite parfois des anciens en classe pour des témoignages oraux.
-  - Suit l'insertion des promotions de façon manuelle.
+**Pains (Problèmes) :**
+- Elle manque de temps pour gérer un blog.
+- Elle a peur de publier un article avec des erreurs.
+- Elle a besoin d'un espace simple pour écrire ses articles.
 
-- **Ce qu'il Pense :**
-  - "Nos anciens forment la meilleure vitrine technique de l'école."
+**Gains (Bénéfices) :**
+- Partager facilement son expérience.
+- Aider les étudiants.
+- Présenter son parcours professionnel.
 
-- **Ce qu'il Ressent :**
-  - **Fierté pédagogique :** Satisfaction de voir les lauréats transmettre leur savoir.
-  - **Frustration :** Manque d'un outil central pour capitaliser ces retours.
-
----
-
-## 4. Synthèse : Douleurs (Pains), Gains & Opportunités
-
-### Frustrations (Pains)
-- Perte d'informations dans les messageries.
-- Coût technique et difficulté de maintenir un blog personnel.
-- Peur du jugement et manque de relecture avant publication.
-- Difficulté à retrouver les expériences des anciens lauréats.
-
-### Gains attendus
-- Publication simple avec possibilité d'enregistrer un brouillon.
-- Profil professionnel valorisant les liens LinkedIn et GitHub.
-- Lecture mobile fluide et agréable.
-- Système de modération clair.
-- Partage et conservation des expériences professionnelles.
-
-### Opportunités produit
-- Créer une interface Mobile-First rapide.
-- Ajouter des filtres par catégories, tags et temps de lecture.
-- Créer une fiche auteur valorisant chaque lauréat.
-- Mettre en place un cycle éditorial simple :
-  - `Brouillon`
-  - `Révision`
-  - `Publié`
-  - `Archivé`
+**Opportunités (Idées pour le blog) :**
+- Ajouter un espace pour écrire des articles.
+- Permettre d'enregistrer les articles comme brouillons.
+- Ajouter des tags et des liens LinkedIn.
+- Vérifier les articles avant leur publication.
 
 ---
 
-## 5. Conclusion
+## 4. Carte d'empathie – Karim (Formateur / Modérateur)
 
-La carte d'empathie permet de comprendre les besoins, les comportements, les frustrations et les attentes des apprenants, des lauréats et des formateurs.
+| Quadrant | Description |
+|---|---|
+| **Dit** | « Les articles doivent être corrects et utiles pour les étudiants. » |
+| **Fait** | Il lit les articles, demande des corrections et valide les publications. |
+| **Pense** | « Je dois vérifier les articles avant leur publication. » |
+| **Ressent** | Il se sent responsable de la qualité des articles. |
 
-Elle constitue une base pour créer les fiches Personas et identifier les fonctionnalités nécessaires au Blog des Lauréats.
+**Pains (Problèmes) :**
+- Il reçoit plusieurs articles à vérifier.
+- Il perd du temps pour contrôler les publications.
+- Il a besoin de mieux organiser les articles.
+
+**Gains (Bénéfices) :**
+- Vérifier les articles facilement.
+- Publier des articles de qualité.
+- Organiser les articles par catégories.
+
+**Opportunités (Idées pour le blog) :**
+- Ajouter un espace d'administration.
+- Afficher les articles en attente.
+- Permettre de valider ou refuser un article.
+- Ajouter un motif pour demander des corrections.
+- Gérer les catégories.
+
+---
+
+## 5. Synthèse générale
+
+| Profil | Besoin principal |
+|---|---|
+| **Youssef** | Trouver des conseils et lire des expériences. |
+| **Sara** | Partager son expérience avec les étudiants. |
+| **Karim** | Vérifier et organiser les articles. |
+
+## 6. Conclusion
+
+La carte d'empathie nous aide à comprendre les trois utilisateurs.
+
+- **Youssef** cherche des conseils.
+- **Sara** veut partager son expérience.
+- **Karim** vérifie les articles.
+
+Grâce à cette analyse, nous pouvons créer un blog simple et utile pour tous les utilisateurs.
+
+> **Remarque :** Ces informations sont des hypothèses. Nous devons les vérifier avec de vraies interviews ou observations.

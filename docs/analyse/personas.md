@@ -1,101 +1,99 @@
-# Fiches Personas : Blog des Lauréats
+# Personas – Blog des Lauréats SoliCode
 
-Ces fiches présentent trois profils types d'utilisateurs du Blog des Lauréats. Elles sont basées sur la carte d'empathie (`empathie.md`).
+## 1. Youssef – Persona Primaire 1
 
-## 1. Persona Primaire 1 : Youssef (Apprenant)
+### Identité
+- **Âge :** 21 ans.
+- **Statut :** Apprenant en 1re année de Développement Web.
+- **Situation :** Il prépare son premier stage et son premier entretien technique.
 
-- **Identité & Citation :**
-  - Nom : Youssef Alami.
-  - Âge : 21 ans.
-  - Statut : Apprenant en 2e année Développement Web à SoliCode Tanger.
-  - « J'ai besoin de savoir comment réussir mon premier test technique et mon stage. »
+### Citation
+« Je veux apprendre grâce aux expériences des anciens lauréats et préparer mon avenir professionnel. »
 
-- **Profil & Contexte Quotidien :**
-  - Travaille sur PC pendant la formation et lit sur smartphone pendant ses trajets.
-  - Maîtrise les bases de PHP, Laravel, Tailwind CSS et GitHub.
+### Profil quotidien
+Youssef suit des cours de développement web. Il réalise des projets et cherche des conseils sur Internet. Il utilise son ordinateur et son smartphone pour apprendre.
 
-- **Objectifs & Motivations Clés :**
-  - Trouver des expériences concrètes d'anciens lauréats.
-  - Comprendre les attentes des recruteurs lors des entretiens techniques.
+### Objectifs
+- Trouver un stage en développement web.
+- Réussir son entretien technique.
+- Lire les expériences des anciens lauréats.
+- Améliorer ses compétences.
 
-- **Frustrations & Points de Friction :**
-  - Les articles généralistes ne répondent pas à ses besoins.
-  - Il perd du temps à chercher des informations fiables sur plusieurs sites.
+### Frustrations
+- Il ne trouve pas facilement des conseils pour les débutants.
+- Il manque d'informations sur les expériences des anciens lauréats.
+- Il cherche des informations sur plusieurs sites.
 
-- **Attentes & Scénario d'Usage :**
-  - Filtrer les articles par catégorie et tag.
-  - Consulter le temps de lecture et le profil de l'auteur.
-  - Scénario : Youssef ouvre le blog sur son smartphone, filtre les articles par « Tutoriels Laravel », lit un article et consulte le profil LinkedIn de son auteur.
-
----
-
-## 2. Persona Primaire 2 : Sara (Lauréate)
-
-- **Identité & Citation :**
-  - Nom : Sara Benjelloun.
-  - Âge : 24 ans.
-  - Statut : Développeuse Full-Stack junior, lauréate de la promotion 2025.
-  - « Je veux partager les erreurs que j'ai évitées en entreprise pour aider les apprenants. »
-
-- **Profil & Contexte Quotidien :**
-  - Travaille avec Laravel dans une entreprise informatique.
-  - Dispose de peu de temps libre.
-  - Utilise régulièrement LinkedIn et souhaite valoriser son profil professionnel.
-
-- **Objectifs & Motivations Clés :**
-  - Partager ses expériences professionnelles et techniques.
-  - Publier des articles sans gérer un blog personnel.
-  - Valoriser son profil auprès des recruteurs et des autres développeurs.
-
-- **Frustrations & Points de Friction :**
-  - Elle n'a pas assez de temps pour maintenir un blog personnel.
-  - Elle craint de publier un article contenant des erreurs sans relecture.
-
-- **Attentes & Scénario d'Usage :**
-  - Rédiger et enregistrer des brouillons.
-  - Ajouter des tags et soumettre ses articles à la modération.
-  - Présenter son profil professionnel.
-  - Scénario : Sara se connecte à son tableau de bord, rédige un article en deux sessions, l'enregistre comme brouillon puis le soumet pour validation.
+### Scénario d'usage concret
+Youssef ouvre le Blog des Lauréats. Il cherche un article sur les entretiens techniques. Il lit les conseils d'un ancien lauréat et découvre les erreurs à éviter. Cela l'aide à préparer son entretien.
 
 ---
 
-## 3. Persona Secondaire : Karim (Formateur & Modérateur)
+## 2. Sara – Persona Primaire 2
 
-- **Identité & Citation :**
-  - Nom : Karim Mansouri.
-  - Âge : 39 ans.
-  - Statut : Formateur référent et coordinateur web à SoliCode Tanger.
-  - « Voir nos lauréats devenir les mentors des nouvelles promotions est notre meilleure vitrine. »
+### Identité
+- **Âge :** 24 ans.
+- **Statut :** Ancienne apprenante de SoliCode, actuellement en poste.
+- **Situation :** Elle travaille dans le développement web.
 
-- **Profil & Contexte Quotidien :**
-  - Utilise un ordinateur de bureau pour son travail.
-  - Supervise les projets Scrum de la filière.
-  - Veille à l'adaptation des compétences enseignées aux besoins des entreprises.
+### Citation
+« Je veux partager mon expérience avec les apprenants sans perdre du temps. »
 
-- **Objectifs & Motivations Clés :**
-  - Garantir la qualité technique et la clarté des articles.
-  - Maintenir un lien avec les anciens lauréats.
-  - Organiser et contrôler les publications.
+### Profil quotidien
+Sara travaille comme développeuse web dans une entreprise. Elle a des expériences qu'elle veut partager avec les apprenants. Elle a peu de temps libre à cause de son travail.
 
-- **Frustrations & Points de Friction :**
-  - Il ne dispose pas d'un outil centralisé pour rassembler les retours des anciens lauréats.
-  - Il rencontre des difficultés pour organiser les sujets sans gestion des catégories.
+### Objectifs
+- Partager son expérience professionnelle.
+- Aider les apprenants à découvrir le monde du travail.
+- Publier des articles facilement.
+- Aider la communauté SoliCode.
 
-- **Attentes & Scénario d'Usage :**
-  - Consulter les articles soumis pour validation.
-  - Publier les articles validés.
-  - Demander des corrections avec un motif.
-  - Gérer les catégories.
-  - Scénario : Karim ouvre l'espace d'administration, consulte les articles en attente, vérifie leur contenu, publie un article valide et ajuste une catégorie si nécessaire.
+### Frustrations
+- Elle manque de temps pour gérer un blog personnel.
+- Elle ne trouve pas facilement une plateforme pour publier ses articles.
+- Elle ne sait pas toujours comment partager ses expériences avec les apprenants.
+
+### Scénario d'usage concret
+Sara ouvre le Blog des Lauréats. Elle écrit un article sur son premier emploi. Elle enregistre son article et l'envoie pour validation. Après la validation du formateur, son article est publié et les apprenants peuvent le lire.
+
+---
+
+## 3. Karim – Persona Secondaire
+
+### Identité
+- **Âge :** 39 ans.
+- **Statut :** Formateur à SoliCode.
+- **Rôle :** Modérateur et responsable de la validation des articles.
+
+### Citation
+« Je veux que les articles publiés soient corrects et utiles pour les lecteurs. »
+
+### Profil quotidien
+Karim accompagne les apprenants et suit leurs projets. Il partage ses connaissances et vérifie les articles du Blog des Lauréats avant leur publication.
+
+### Objectifs
+- Vérifier la qualité des articles.
+- Contrôler les informations.
+- Corriger les erreurs avant la publication.
+- Garder des articles utiles et clairs.
+
+### Frustrations
+- Certains articles contiennent des erreurs.
+- Il manque de temps pour vérifier plusieurs articles.
+- Il est difficile de suivre les articles en attente.
+- Il a besoin d'un espace simple pour gérer les articles.
+
+### Scénario d'usage concret
+Karim ouvre son espace d'administration. Il voit un nouvel article en attente. Il lit l'article et vérifie les informations. Si l'article est correct, il le valide. Sinon, il demande à l'auteur de le corriger.
 
 ---
 
 ## Conclusion
 
-Les trois Personas représentent les utilisateurs du Blog des Lauréats :
+Ces trois Personas représentent les utilisateurs du Blog des Lauréats :
 
-- **Youssef :** lecteur qui cherche des conseils et des expériences.
-- **Sara :** auteure qui souhaite partager ses connaissances.
-- **Karim :** modérateur qui contrôle et valide les articles.
+- **Youssef :** Il lit les articles pour trouver des conseils.
+- **Sara :** Elle partage son expérience avec les apprenants.
+- **Karim :** Il vérifie les articles avant leur publication.
 
-Ces profils permettent d'identifier les besoins des utilisateurs et les fonctionnalités nécessaires pour concevoir le Blog des Lauréats.
+Ces Personas nous aident à comprendre les utilisateurs et à créer un blog simple et utile pour chacun.
