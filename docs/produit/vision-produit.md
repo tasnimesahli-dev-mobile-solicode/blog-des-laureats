@@ -1,82 +1,71 @@
+# Vision Produit — Blog des Lauréats
 
-# Vision Produit : Blog des Lauréats
+**Projet :** Blog des Lauréats
+**Réalisé par :** Tasnime Sahli
+**Encadré par :** ES-Sarraj Fouad
+**Établissement :** SoliCode Tanger – OFPPT
 
-## 1. Énoncé de la Vision Produit
+---
 
-Le **Blog des Lauréats** est une plateforme web dédiée au partage des expériences, des conseils et des réussites professionnelles des anciens étudiants de SoliCode Tanger, afin d'inspirer et d'accompagner les étudiants actuels.
-
-### Problème identifié
-
-- Les parcours de réussite des anciens étudiants sont peu connus.
-- Les étudiants ont besoin de conseils et d'inspiration pour préparer leur avenir professionnel.
-- Les expériences des lauréats sont dispersées sur plusieurs réseaux sociaux.
+## 1. Point de Vue (POV — Point of View)
 
 ### Public cible
 
-- **Les lauréats :** partager leurs expériences, leurs réussites et leurs conseils.
-- **Les étudiants :** découvrir des témoignages et apprendre des expériences des anciens étudiants.
-- **L'équipe pédagogique :** suivre, organiser et valider les publications.
+- **Les apprenants :** souhaitent découvrir les expériences des anciens étudiants pour préparer leur avenir professionnel.
+- **Les lauréats diplômés :** souhaitent partager leurs expériences, leurs réussites et leurs conseils.
+- **L'équipe pédagogique :** souhaite organiser et contrôler les publications.
 
-### Proposition de valeur
+### Problème identifié
 
-Offrir un espace simple, centralisé et accessible qui permet aux lauréats de partager leurs expériences et aux étudiants de profiter de conseils et de témoignages utiles pour leur avenir professionnel.
+- Les expériences des anciens étudiants sont peu connues.
+- Les apprenants manquent de témoignages et de conseils professionnels.
+- Les informations sont dispersées sur plusieurs réseaux sociaux.
 
----
+### Besoin des utilisateurs
 
-## 2. Elevator Pitch — Geoffrey Moore
-
-| Élément | Réponse |
-|---|---|
-| Pour qui ? | Les lauréats et les étudiants de SoliCode Tanger. |
-| Quel besoin ? | Partager et découvrir des expériences professionnelles. |
-| Quel produit ? | Le Blog des Lauréats, une plateforme web de partage d'expériences. |
-| Quel bénéfice ? | Valoriser les réussites et inspirer les étudiants grâce aux témoignages. |
-| Quelle différence ? | Un espace centralisé, organisé et dédié aux expériences des lauréats de SoliCode. |
-
-### Présentation complète
-
-Pour les lauréats et les étudiants de SoliCode Tanger, qui souhaitent partager ou découvrir des expériences professionnelles, le **Blog des Lauréats** est une plateforme web de publication d'articles qui valorise les parcours de réussite et facilite le partage de conseils. Contrairement aux réseaux sociaux, notre plateforme centralise les témoignages dans un espace organisé et entièrement dédié à la communauté SoliCode.
+Créer un espace centralisé pour partager les expériences des lauréats et permettre aux apprenants de découvrir leurs parcours.
 
 ---
 
-## 3. Product Goal officiel Scrum
+## 2. Vision Produit (Product Goal)
 
-Créer une plateforme web accessible et organisée qui permet aux lauréats de SoliCode Tanger de partager leurs expériences professionnelles à travers des articles, et aux étudiants de découvrir ces témoignages afin de s'inspirer, d'apprendre et de mieux préparer leur avenir professionnel.
+Le **Blog des Lauréats** est une plateforme web destinée aux apprenants et aux anciens étudiants de SoliCode Tanger.
 
-### Résultats attendus
+Elle permet aux lauréats de publier des articles pour partager leurs expériences professionnelles, leurs réussites et leurs conseils.
 
-- Permettre aux lauréats de publier et partager des articles.
-- Permettre aux étudiants de consulter les articles et leurs détails.
-- Organiser les articles par catégories.
-- Permettre à l'équipe pédagogique de gérer et valider les publications.
-- Faciliter l'accès aux expériences et aux conseils des anciens étudiants.
+Elle permet également aux apprenants de consulter ces témoignages pour s'inspirer, apprendre et préparer leur avenir professionnel.
 
 ---
 
-## 4. Critères de Réussite Produit
+## 3. Piliers du Projet
 
-| Indicateur | Objectif |
-|---|---|
-| Lauréats participants | Au moins 30 lauréats en 1 an |
-| Articles publiés | Au moins 50 articles en 6 mois |
-| Lectures | Atteindre 500 visites par mois |
-| Temps de lecture | Une moyenne supérieure à 2 minutes par article |
-| Qualité des articles | Au moins 90 % des articles validés |
-| Performance | Temps de chargement inférieur à 2 secondes |
-
-*Remarque : ces chiffres sont des objectifs prévisionnels à confirmer avec le Product Owner (Groupe 1).*
+| Pilier               | Description                                                                      |
+| -------------------- | -------------------------------------------------------------------------------- |
+| Partage d'expérience | Permettre aux lauréats de partager leurs parcours et leurs conseils.             |
+| Profils auteurs      | Présenter les informations des lauréats qui publient des articles.               |
+| Qualité éditoriale   | Gérer les articles selon leur statut : brouillon, en attente, publié et archivé. |
+| Simplicité           | Proposer une interface simple et facile à utiliser.                              |
 
 ---
 
-## 5. Validation Formelle
+## 4. Objectifs chiffrés
 
-La Vision Produit et le Product Goal sont présentés à l'équipe de développement et au Product Owner (Groupe 1) pour discussion, ajustement et validation.
+Les objectifs permettent de mesurer la réussite du Blog des Lauréats.
 
-| Rôle | Nom / Groupe | Statut |
-|---|---|---|
-| Product Owner | Groupe 1 | En attente de validation |
-| Équipe de développement | Équipe Blog des Lauréats | En attente de validation |
+| Indicateur            | Objectif                                    |
+| --------------------- | ------------------------------------------- |
+| Lauréats participants | Au moins 30 en 1 an.                        |
+| Articles publiés      | Au moins 50 en 6 mois.                      |
+| Lectures              | Atteindre 500 visites par mois.             |
+| Qualité des articles  | Au moins 90 % des articles validés.         |
+| Performance           | Temps de chargement inférieur à 2 secondes. |
 
-**Date de validation :** À compléter après l'accord du Product Owner.
+*Remarque : ces chiffres sont des objectifs prévisionnels à confirmer avec le Product Owner.*
 
-**Statut général :** En attente de validation.
+---
+
+## 6. Conclusion
+
+La Vision Produit définit pourquoi le Blog des Lauréats existe, à qui il s'adresse et quelle valeur il apporte.
+
+Elle donne une direction au projet et permet de guider les décisions pendant le développement.
