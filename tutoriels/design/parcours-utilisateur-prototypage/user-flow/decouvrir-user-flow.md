@@ -2,11 +2,11 @@
 
 ## 1. Objectif
 
-Représenter le parcours suivi par un utilisateur dans l'application Blog des Lauréats.
+Représenter le parcours principal suivi par un visiteur dans l'application **Blog Publication Article**, depuis l'ouverture du site jusqu'à la consultation d'un article.
 
 ## 2. Scénario principal
 
-Le visiteur ouvre le site, arrive sur la page d'accueil, recherche un article et consulte son détail si l'article existe.
+Le visiteur ouvre le site et arrive sur la page d'accueil. Il saisit un mot-clé dans la barre de recherche pour trouver un article. Si le champ est rempli et que l'article existe, le système affiche les résultats. Le visiteur sélectionne ensuite un article pour consulter son contenu détaillé.
 
 ## 3. Diagramme Mermaid
 
@@ -16,21 +16,25 @@ flowchart TD
     B --> C[Saisir un mot-clé]
     C --> D[Lancer la recherche]
     D --> E{Champ vide ?}
+
     E -->|Oui| F[Demander une saisie]
     F --> C
+
     E -->|Non| G{Article trouvé ?}
     G -->|Oui| H[Afficher les résultats]
-    H --> I[Consulter le détail de l'article]
-    G -->|Non| J[Aucun article trouvé]
-    J --> C
+    H --> I[Choisir un article]
+    I --> J[Consulter le détail de l'article]
+
+    G -->|Non| K[Aucun article trouvé]
+    K --> C
 ```
 
 ## 4. Cas particuliers
 
-- Recherche vide : demander une saisie.
-- Article trouvé : afficher les résultats.
-- Aucun article : afficher un Empty State.
+- **Recherche vide :** demander au visiteur de saisir un mot-clé.
+- **Article trouvé :** afficher les résultats de recherche.
+- **Aucun article trouvé :** afficher un message « Aucun article trouvé » et permettre une nouvelle recherche.
 
 ## 5. Conclusion
 
-Le User Flow permet de comprendre le parcours de l'utilisateur avant de créer les maquettes du Blog des Lauréats.
+Le User Flow permet de visualiser les étapes et les décisions du visiteur dans l'application Blog Publication Article. Il facilite la préparation des maquettes des interfaces avant leur développement.
